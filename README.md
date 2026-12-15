@@ -1,5 +1,7 @@
 # HadirKu — Sistem Absensi Karyawan Modern
 
+🚀 **Buka Aplikasi Live:** [https://epeplumut242-svg.github.io/absensi-karyawan/](https://epeplumut242-svg.github.io/absensi-karyawan/)
+
 Aplikasi web sistem absensi karyawan modern yang responsif (**mobile-first** untuk karyawan dan **desktop dashboard** untuk Admin/HRD), dibangun dengan **React + TypeScript + Vite + Tailwind CSS + Lucide React**.
 
 ## Fitur Utama
